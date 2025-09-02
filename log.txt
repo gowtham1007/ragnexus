@@ -723,3 +723,22 @@ System.Threading.Channels.ChannelClosedException: The channel has been closed.
 2025-09-02 11:42:43.663 +05:30 [VRB] Converting params for Notification $/setTrace to OmniSharp.Extensions.LanguageServer.Protocol.Models.SetTraceParams
 2025-09-02 11:42:43.664 +05:30 [DBG] Finished: Routing Notification $/setTrace in 0ms
 2025-09-02 11:42:43.664 +05:30 [DBG] Finished: Processing notification $/setTrace in 1ms
+2025-09-02 11:57:30.117 +05:30 [INF] This only goes file...
+2025-09-02 11:57:31.186 +05:30 [INF] Foo
+2025-09-02 11:57:32.770 +05:30 [DBG] Finding descriptors for initialize
+2025-09-02 11:57:33.003 +05:30 [DBG] Queueing "Serial":initialize:0 request for processing
+2025-09-02 11:57:33.034 +05:30 [DBG] Starting: Processing request initialize 0
+2025-09-02 11:57:33.036 +05:30 [DBG] Starting: Routing Request (0) initialize
+2025-09-02 11:57:33.043 +05:30 [VRB] Converting params for Request (0) initialize to OmniSharp.Extensions.LanguageServer.Protocol.Models.InternalInitializeParams
+2025-09-02 11:57:33.044 +05:30 [VRB] Converting params for Notification initialize to OmniSharp.Extensions.LanguageServer.Protocol.Models.InternalInitializeParams
+2025-09-02 11:57:33.910 +05:30 [VRB] Response value was OmniSharp.Extensions.LanguageServer.Protocol.Models.InitializeResult
+2025-09-02 11:57:33.927 +05:30 [DBG] Finished: Routing Request (0) initialize in 890ms
+2025-09-02 11:57:33.930 +05:30 [DBG] Finished: Processing request initialize 0 in 894ms
+2025-09-02 11:58:03.538 +05:30 [DBG] Finding descriptors for initialized
+2025-09-02 11:58:03.547 +05:30 [DBG] Queueing "Serial":initialized request for processing
+2025-09-02 11:58:03.555 +05:30 [DBG] Starting: Processing notification initialized
+2025-09-02 11:58:03.556 +05:30 [DBG] Starting: Routing Notification initialized
+2025-09-02 11:58:03.557 +05:30 [VRB] Converting params for Notification initialized to OmniSharp.Extensions.LanguageServer.Protocol.Models.InitializedParams
+2025-09-02 11:58:03.642 +05:30 [WRN] No ConfigurationItems have been defined, configuration won't surface any configuration from the client!
+2025-09-02 11:58:03.691 +05:30 [DBG] Finished: Routing Notification initialized in 133ms
+2025-09-02 11:58:03.692 +05:30 [DBG] Finished: Processing notification initialized in 135ms
