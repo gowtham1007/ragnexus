@@ -31,7 +31,6 @@ import Navbar from "./Components/Navbar";
 import About from "./Pages/About";
 import Git from './Pages/Git';
 import Hero from "./Pages/Hero";
-import Offers from "./Pages/Offers";
 import Services from "./Pages/Services";
 import Social from "./Pages/Social";
 const App = () => {
@@ -42,7 +41,7 @@ const App = () => {
       <section id="about"><About /></section>
       <section id="services"><Services /></section>
       <section id="social"><Social /></section>
-      <section id="offers"><Offers /></section>
+      {/* <section id="offers"><Offers /></section> */}
       <section id="git"><Git/></section>
       <Foot />
     </>
